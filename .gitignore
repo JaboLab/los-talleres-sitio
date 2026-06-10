@@ -1,0 +1,13 @@
+# Editor / herramientas locales
+.claude/
+
+# Archivos comprimidos temporales
+*.zip
+*.tar.gz
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Netlify
+.netlify/
